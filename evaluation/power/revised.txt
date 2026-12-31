@@ -1,0 +1,10 @@
+Revised timing
+ms=252899 timer=1 T=21.9 RH=49.5 baseline 1/6
+ms=312904 timer=1 T=21.9 RH=49.5 baseline 2/6
+ms=372908 timer=1 T=21.9 RH=49.5 baseline 3/6
+ms=432909 timer=1 T=21.9 RH=49.5 baseline 4/6
+awake_us,sleep_call_us
+138662,59866155
+138629,59865347
+138998,59862172
+138841,59865980

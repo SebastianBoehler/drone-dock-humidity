@@ -1,0 +1,37 @@
+{
+  "training_source": "doi:10.5281/zenodo.15130001, DHT22 on the minute, 2-5 Sep 2024",
+  "trend_cut": 4.25,
+  "rule": "dot(inputs, weights) + bias >= decision_logit",
+  "models": {
+    "logistic_two": {
+      "inputs": [
+        "excess_pp",
+        "change_pp"
+      ],
+      "weights": [
+        0.2668052255052846,
+        0.20365974603411344
+      ],
+      "bias": -1.5889579100805564,
+      "decision_logit": -0.3904678914498656
+    },
+    "logistic_five": {
+      "inputs": [
+        "current_rh",
+        "excess_pp",
+        "change_pp",
+        "temp_c",
+        "change_c"
+      ],
+      "weights": [
+        -0.06066204822928145,
+        0.42506553007123804,
+        0.15578173376104268,
+        -0.33284188327469516,
+        -0.67885364996507
+      ],
+      "bias": 5.33637618373608,
+      "decision_logit": -0.44991331862357375
+    }
+  }
+}

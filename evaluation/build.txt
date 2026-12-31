@@ -1,0 +1,18 @@
+power
+Sketch uses 314152 bytes (23%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.
+replay
+Sketch uses 319640 bytes (24%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.
+demo
+Sketch uses 319684 bytes (24%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.
+fp32
+Sketch uses 313616 bytes (23%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.
+int8
+Sketch uses 313600 bytes (23%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.
+trend
+Sketch uses 313584 bytes (23%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 20320 bytes (6%) of dynamic memory, leaving 307360 bytes for local variables. Maximum is 327680 bytes.

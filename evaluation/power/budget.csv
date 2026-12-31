@@ -1,0 +1,3 @@
+schedule,samples,sample_min_s,sample_max_s,period_s,frequency_hz,awake_ms,sleep_call_ms,duty_pct,sensor_ma,low_ma,low_mw,low_mj_per_cycle,high_ma,high_mw,high_mj_per_cycle
+original,4,60.065,60.066,60.065787,0.016648,178.2915,59887.495,0.296827,0.034479,0.921152,3.039802,182.588102,1.033946,3.412023,204.945856
+revised,4,60.001,60.005,60.003696,0.016666,138.7825,59864.9135,0.23129,0.034499,0.902035,2.976717,178.614022,0.989926,3.266755,196.017348

@@ -1,0 +1,10 @@
+seconds,split,clear,persist
+5,train,0,23
+5,valid,0,21
+5,test,0,24
+60,train,287,541
+60,valid,431,466
+60,test,329,551
+300,train,143,134
+300,valid,221,25
+300,test,145,62

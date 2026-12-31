@@ -1,0 +1,14 @@
+test fp32 n=880 fp=90 fn=64 mismatch=0
+test int8 n=880 fp=90 fn=64 mismatch=0
+test trend n=880 fp=91 fn=64 mismatch=0
+22000 calls per batch, microseconds, fp32 int8 trend
+62614 60998 48927
+62499 60989 48994
+62498 60997 48990
+62567 60999 48998
+62476 60992 48959
+62653 61002 48950
+62476 60996 48953
+62653 60995 48947
+62476 60999 48949
+Drone dock | live DHT22 | sampling every 60 s
